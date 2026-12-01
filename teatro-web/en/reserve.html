@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-root="../">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a table | TEATRO Shibin El Kom</title>
+<meta name="description" content="Reserve a table at TEATRO Shibin El Kom — indoors or outdoors, instant confirmation on WhatsApp: +20 10 70555706.">
+<meta name="theme-color" content="#000000">
+<meta property="og:image" content="../assets/img/menu/food.jpg">
+<link rel="canonical" href="https://teatroegy.com/">
+<link rel="alternate" hreflang="ar" href="../reserve.html">
+<link rel="icon" href="../favicon.png">
+<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/cairo-latin-700-normal.woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-header"></div>
+
+<main id="main">
+
+  <section class="pagehead">
+    <div class="shell" data-reveal style="max-width:720px">
+      <p class="kicker">Reservations</p>
+      <h1 class="h1">Book your table</h1>
+      <p class="lead" style="margin-top:16px">Fill in the details and we will prepare a ready-to-send WhatsApp message for our reservations line — one minute, no account needed.</p>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="shell grid-2" style="align-items:start">
+      <div data-reveal>
+        <h2 class="h2" style="font-size:clamp(18px,2vw,22px)">Why book here</h2>
+        <ul class="ticks" style="margin-top:16px">
+          <li>Tables inside the room or outdoors</li>
+          <li>Great for gatherings and birthdays</li>
+          <li>Fast confirmation during opening hours (9 AM — 2 AM)</li>
+          <li>No fees and nothing stored on this site</li>
+        </ul>
+        <div class="card" style="margin-top:26px">
+          <h3>In a hurry?</h3>
+          <p style="margin-bottom:14px">Call reservations directly:</p>
+          <p style="display:flex;flex-direction:column;gap:6px">
+            <a class="link-gold" href="tel:+201070555706" dir="ltr" style="font-size:17px">010 7055 5706</a>
+            <a class="link-gold" href="tel:+201070555708" dir="ltr" style="font-size:17px">010 7055 5708</a>
+          </p>
+          <p class="muted" style="margin-top:12px" dir="ltr">info@teatroegy.com</p>
+        </div>
+        <figure class="figure" style="margin-top:20px">
+          <img src="../assets/img/menu/food.jpg" alt="Official food menu cover — TEATRO FOOD MENU" width="900" height="900" loading="lazy">
+          <figcaption><b>2 AM</b> · Last table, last order</figcaption>
+        </figure>
+      </div>
+
+      <form class="form" id="bookForm" novalidate data-wa="201070555706" data-reveal>
+        <h2 class="h3" style="font-size:17px;margin-bottom:4px">Booking details</h2>
+        <p class="muted" style="margin-bottom:6px">Fields marked with * are required.</p>
+        <div class="row">
+          <div class="field"><label for="fName">Name *</label><input id="fName" name="name" type="text" placeholder="Your name" autocomplete="name" required></div>
+          <div class="field"><label for="fPhone">Phone *</label><input id="fPhone" name="phone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" dir="ltr" autocomplete="tel" required></div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="fDate">Date *</label><input id="fDate" name="date" type="date" required></div>
+          <div class="field"><label for="fTime">Time *</label><input id="fTime" name="time" type="time" value="20:00" required></div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="fGuests">Guests</label>
+            <select id="fGuests" name="guests"><option>1</option><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9+</option></select>
+          </div>
+          <div class="field"><label for="fArea">Preferred area</label>
+            <select id="fArea" name="area"><option value="inside">Indoors</option><option value="outdoor">Outdoors</option><option value="hookah">Hookah area</option><option value="any">No preference</option></select>
+          </div>
+        </div>
+        <div class="field"><label for="fNote">Notes (optional)</label><textarea id="fNote" name="note" rows="3" placeholder="Birthday, cake, quiet table, high chair…"></textarea></div>
+        <button class="btn btn--light btn--wide" type="submit">Confirm on WhatsApp</button>
+        <p class="hint" id="formHint" role="status">Your message goes to the reservations line only — nothing is stored here.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="quote">
+    <div class="shell" data-reveal>
+      <img src="../assets/img/brand/monogram.png" alt="" aria-hidden="true" width="40" height="54">
+      <blockquote>“The best reservation is the one that lets you relax before you arrive.”</blockquote>
+      <cite>TEATRO · Reservations</cite>
+    </div>
+  </section>
+
+</main>
+
+<div id="site-footer"></div>
+<script src="../assets/js/chrome.js"></script>
+<script src="../assets/js/app.js" defer></script>
+</body>
+</html>
