@@ -1,24 +1,24 @@
-# TEATRO — asset provenance
+# TEATRO — assets & provenance
 
-**Rule: every image and font here is official (teatroegy.com). No stock, no generated imagery.**
+All imagery is **official TEATRO material**. No AI-generated or stock substitutes.
 
-| file | origin |
-|---|---|
-| `brand/logo-full.png` | official TEATRO lockup (monogram + wordmark + tagline) |
-| `brand/monogram.png` | crop of the official lockup |
-| `brand/wordmark.png` | crop of the official lockup (hero title) |
-| `menu/bev.jpg` | official **TEATRO BEV MENU** cover |
-| `menu/breakfast.jpg` | official **TEATRO BREAKFAST** cover |
-| `menu/food.jpg` | official **TEATRO FOOD MENU** cover |
-| `menu/hookah.jpg` | official **TEATRO HOOKAH** cover |
-| `official/dish-1..5.jpg` | item photos from the official site (`/assets/upload/items/…`) |
-| `../fonts/cairo-*.woff2` | **Cairo** — the typeface used by the official site stylesheet |
-| `favicon.png` | square build from the official monogram |
+| File | Source | Notes |
+|---|---|---|
+| `brand/logo-full.png` | `teatroegy.com/front_assets/footer-logo.png` | 2000×2600 official lockup |
+| `brand/monogram.png` | crop of the official lockup | 1273×1703 |
+| `brand/wordmark.png` | crop of the official lockup | 1910×820 |
+| `menu/bev.jpg` | official BEV MENU cover | 900² |
+| `menu/breakfast.jpg` | official BREAKFAST menu cover | 900² |
+| `menu/food.jpg` | official FOOD MENU cover | 900² |
+| `menu/hookah.jpg` | official HOOKAH menu cover | 900² |
+| `official/dish-1..5.jpg` | official menu photography | cheese & meat sambousek, creamy chicken / seafood / orzo soups |
+| `fonts/cairo-*.woff2` | Cairo (the official site's typeface) | AR + Latin, 400/600/700 |
 
-Official style facts from `https://teatroegy.com/front_assets/css/style.rtl.css`:
-`body{background:#000;font-family:'Cairo'}`, headings `font-weight:400–600`, gold accents on black.
-Gold used here: **#BB936A** — sampled from the official logo file.
+**Brand tokens** — background `#000` (sections `#060505` / `#0b0908`), gold `#BB936A`
+(soft `#d9b98d`, sampled from the official logo), text `#ece6dd`, dim `#9d9387`.
+Primary CTA = white pill. Tagline: *Enjoy the Golden Vibes*.
 
-Contact (official contact page): 01070555706 · 01070555708 · info@teatroegy.com ·
-Gamal Abd El Nasser St., in front of the University administration building, next to
-City Club's main gate — Shibin El Kom, Menoufia 32111. Hours: until 2 AM.
+**Contact** — 010 7055 5706 / 010 7055 5708 · info@teatroegy.com ·
+Gamal Abd El Nasser St., in front of the University administration building, Shibin El Kom ·
+daily 9 AM – 2 AM · [Facebook](https://www.facebook.com/TeatroEgyCom/) ·
+[Instagram](https://www.instagram.com/teatroegy/) · [Messenger](https://m.me/108740528481074).
