@@ -2,6 +2,8 @@
 <html lang="ar" dir="rtl" data-root="">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self'; frame-src 'self'; base-uri 'self'; form-action 'self' https://wa.me; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TEATRO | تياترو — Enjoy the golden vibes · شبين الكوم</title>
 <meta name="description" content="تياترو شبين الكوم: قهوة ومشروبات، منيو فطار، مطبخ، وشيشة. الأربع منيوهات والحجز المباشر على واتساب. شارع جمال عبد الناصر أمام مبنى إدارة الجامعة — يوميًا حتى ٢ ص.">
@@ -131,41 +133,22 @@
     </div>
   </div>
 
-  <!-- ── story ─────────────────────────────────────────────── -->
-  <section class="sec" id="story">
-    <div class="shell grid-2">
-      <div data-reveal>
-        <p class="kicker">Our story · الحكاية</p>
-        <h2 class="h2">الاسم مبني على فكرة المسرح</h2>
-        <p class="sub" style="margin-top:16px">
-          تياترو بدأ بهدف واحد: مكان في شبين الكوم تقدر تقف فيه شوية عن زحمة اليوم.
-          لمبات دافية، ذهب على أسود، وستارة بتتفتح على حاجة تستاهل تقعد لها.
-        </p>
-        <p class="sub" style="margin-top:14px">
-          من أول فنجان الصبح لحد آخر كوباية بعد نص الليل — قهوة بتتوزن، مطبخ بيسخن وقت الطلب،
-          وخِدمة بتعرف طلبك قبل ما تقوله.
-        </p>
-        <div class="stats" style="margin-top:28px">
-          <div class="stat"><b>٢١ ألف+</b><span>متابع على فيسبوك</span></div>
-          <div class="stat"><b>★ ٤٫٠</b><span>تقييم جوجل</span></div>
-          <div class="stat"><b>٢ ص</b><span>نقفل كل يوم</span></div>
-        </div>
-        <a class="btn btn--outline" style="margin-top:26px" href="about.html">اقرأ الحكاية كاملة</a>
-      </div>
-
-      <figure class="figure" data-reveal>
-        <picture><source srcset="assets/img/menu/bev.webp" type="image/webp"><img src="assets/img/menu/bev.jpg" alt="غلاف منيو المشروبات الرسمي — TEATRO BEV MENU" width="900" height="900" loading="lazy"></picture>
-        <figcaption><b>4.0</b> · ٢٠ مراجعة على جوجل</figcaption>
-      </figure>
+  <!-- ── story teaser (full story lives on about.html) ───── -->
+  <div class="strip">
+    <div class="strip__in">
+      <picture><source srcset="assets/img/brand/monogram.webp" type="image/webp"><img src="assets/img/brand/monogram.png" alt="" aria-hidden="true" loading="lazy"></picture>
+      <b>THE STAGE · الحكاية</b>
+      <span>«تياترو» يعني المسرح — لمبات دافية، ذهب على أسود، وستارة بتتفتح على حاجة تستاهل تقعد لها.</span>
+      <a href="about.html" class="link-gold">اقرأ الحكاية ←</a>
     </div>
-  </section>
+  </div>
 
-  <!-- ── quote ─────────────────────────────────────────────── -->
-  <section class="quote">
+  <!-- ── signature line ───────────────────────────────────── -->
+  <section class="quote" aria-label="شعار تياترو">
     <div class="shell" data-reveal>
       <picture><source srcset="assets/img/brand/monogram.webp" type="image/webp"><img src="assets/img/brand/monogram.png" alt="" aria-hidden="true" width="44" height="58"></picture>
       <blockquote>«كل حاجة هنا بتحصل على مهل — لأن الذهب محتاج وقت عشان يلمع.»</blockquote>
-      <cite>TEATRO · Shibin El Kom</cite>
+      <cite>Enjoy the Golden Vibes</cite>
     </div>
   </section>
 
@@ -266,101 +249,27 @@
     </div>
   </section>
 
-  <!-- ── reservations ─────────────────────────────────────── -->
+  <!-- ── booking band (the full form lives on reserve.html) ── -->
   <section class="sec" id="reserve" style="border-top:1px solid rgba(255,255,255,.07);background:radial-gradient(70% 90% at 100% 0%,rgba(187,147,106,.1),transparent 58%),#060505">
-    <div class="shell grid-2" style="align-items:start">
-
-      <div data-reveal>
+    <div class="shell bookband" data-reveal>
+      <div class="bookband__tx">
         <p class="kicker">Reservations · الحجز</p>
-        <h2 class="h2">احجز طاولتك</h2>
-        <p class="lead" style="margin-top:12px">اكتب التفاصيل، وهنجهّزلك رسالة واتساب جاهزة على رقم الحجوزات — دقيقة واحدة وبدون تسجيل.</p>
-        <h3 class="h3" style="margin-top:22px;font-size:17px">ليه تحجز من هنا</h3>
-        <ul class="ticks" style="margin-top:16px">
-          <li>طاولات جوه الصالة أو في الهوا الطلق</li>
-          <li>مناسب للعزومات وأعياد الميلاد واللمّات</li>
-          <li>تأكيد سريع خلال مواعيد العمل (٩ ص — ٢ ص)</li>
-          <li>مفيش رسوم ولا بيانات مخزّنة على الموقع</li>
-        </ul>
-
-        <div class="card" style="margin-top:26px">
-          <h3>لو مستعجل</h3>
-          <p style="margin-bottom:14px">اتصل مباشرة على رقم الحجوزات:</p>
-          <p style="display:flex;flex-direction:column;gap:6px">
-            <a class="link-gold" href="tel:+201070555706" dir="ltr" style="font-size:17px">010 7055 5706</a>
-            <a class="link-gold" href="tel:+201070555708" dir="ltr" style="font-size:17px">010 7055 5708</a>
-          </p>
-          <p class="muted" style="margin-top:12px" dir="ltr">info@teatroegy.com</p>
+        <h2 class="h2">محتاج طاولة؟ دقيقة واحدة.</h2>
+        <p class="lead" style="margin-top:12px">اختار اليوم والعدد، واحنا نبعتلك تأكيد على واتساب من غير تسجيل ولا رسوم.</p>
+        <div class="bookband__meta">
+          <span><b>9 AM — 2 AM</b> يوميًا</span>
+          <span><b>+20</b> ضيف في اللمّة الواحدة</span>
+          <span><b>0 ج.م</b> رسوم حجز</span>
         </div>
-
-        <figure class="figure" style="margin-top:20px">
-          <picture><source srcset="assets/img/menu/food.webp" type="image/webp"><img src="assets/img/menu/food.jpg" alt="غلاف منيو الطعام الرسمي — TEATRO FOOD MENU" width="900" height="900" loading="lazy"></picture>
-          <figcaption><b>2 AM</b> · آخر ميعاد لآخر طاولة</figcaption>
-        </figure>
       </div>
-
-      <form class="form" id="bookForm" novalidate data-wa="201070555706" data-reveal>
-        <h2 class="h3" style="font-size:17px;margin-bottom:4px">تفاصيل الحجز</h2>
-        <p class="muted" style="margin-bottom:6px">الحقول المعلّمة مطلوبة.</p>
-
-        <div class="row">
-          <div class="field">
-            <label for="fName">الاسم *</label>
-            <input id="fName" name="name" type="text" placeholder="اسمك الكريم" autocomplete="name" required>
-          </div>
-          <div class="field">
-            <label for="fPhone">الموبايل *</label>
-            <input id="fPhone" name="phone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" dir="ltr" autocomplete="tel" required>
-          </div>
-        </div>
-
-        <div class="row">
-          <div class="field">
-            <label for="fDate">التاريخ *</label>
-            <input id="fDate" name="date" type="date" required>
-          </div>
-          <div class="field">
-            <label for="fTime">الوقت *</label>
-            <input id="fTime" name="time" type="time" value="20:00" min="09:00" required>
-          </div>
-        </div>
-
-        <div class="row">
-          <div class="field">
-            <label for="fGuests">عدد الأفراد</label>
-            <select id="fGuests" name="guests">
-              <option value="1">١</option>
-              <option value="2">٢</option>
-              <option value="3">٣</option>
-              <option value="4" selected>٤</option>
-              <option value="5">٥</option>
-              <option value="6">٦</option>
-              <option value="7">٧</option>
-              <option value="8">٨</option>
-              <option value="9+">أكثر من ٨ (لمّة كبيرة)</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="fArea">المكان المفضل</label>
-            <select id="fArea" name="area">
-              <option value="inside">جوه الصالة</option>
-              <option value="outdoor">الهوا الطلق</option>
-              <option value="hookah">منطقة الشيشة</option>
-              <option value="any">مش فارقة</option>
-            </select>
-          </div>
-        </div>
-
-        <div class="field">
-          <label for="fNote">ملاحظات (اختياري)</label>
-          <textarea id="fNote" name="note" rows="3" placeholder="عيد ميلاد، كيكة، طاولة هادية، كرسي أطفال…"></textarea>
-        </div>
-
-        <button class="btn btn--light btn--wide" type="submit">أكّد الحجز على واتساب</button>
-        <p class="hint" id="formHint" role="status">الرسالة بتروح لرقم الحجوزات بس — مفيش تخزين على الموقع.</p>
-      </form>
-
+      <div class="bookband__cta">
+        <a class="btn btn--light" href="reserve.html">احجز طاولة</a>
+        <a class="btn btn--outline" href="tel:+201070555706" dir="ltr">010 7055 5706</a>
+        <a class="link-gold" href="https://m.me/108740528481074" target="_blank" rel="noopener">أو راسلنا على ماسنجر ↗</a>
+      </div>
     </div>
   </section>
+
 </main>
 
 <!-- site footer -->

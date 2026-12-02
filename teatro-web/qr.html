@@ -2,6 +2,8 @@
 <html lang="ar" dir="rtl" data-root="">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self'; frame-src 'self'; base-uri 'self'; form-action 'self' https://wa.me; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>تابلوه QR للطباعة | TEATRO</title>
 <meta name="robots" content="noindex">
@@ -29,7 +31,7 @@
       <p class="lead">اطبع الصفحة دي وحطها على كل طاولة. العميل يقرأ الكود يفتح المنيو أو يحجز في ثانية —
         مفيش أبليكيشن يتحمّل، ولا ورق بيتغير كل موسم.</p>
     </div>
-    <button type="button" class="btn btn--light" onclick="window.print()">اطبع الصفحة</button>
+    <button type="button" class="btn btn--light" id="printBtn">اطبع الصفحة</button>
   </div>
 
   <!-- ── three table tents ────────────────────────────────── -->
