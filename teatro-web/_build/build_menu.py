@@ -271,6 +271,8 @@ def head(m):
 <html lang="{m['lang']}" dir="{m['dir']}" data-root="{m['root']}">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self'; frame-src 'self'; base-uri 'self'; form-action 'self' https://wa.me; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{m['title']}</title>
 <meta name="description" content="{m['desc']}">
@@ -407,6 +409,8 @@ def build(m):
       </div>
     </div>
   </section>
+
+  <noscript><style>.mp-bar{{display:none}}.mp-panel[hidden]{{display:block !important}}</style></noscript>
 
   <div class="mp-bar">
     <div class="shell mp-bar__in">
