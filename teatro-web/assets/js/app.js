@@ -202,6 +202,45 @@
     });
   }
 
+  /* ── rate-your-visit: send happy guests to Google, others to WhatsApp ── */
+  var rate = document.querySelector('.rate');
+  if (rate) {
+    var stars = Array.prototype.slice.call(rate.querySelectorAll('.rate__s'));
+    var hint = document.getElementById('rateHint');
+    var out = document.getElementById('rateOut');
+    var gBtn = document.getElementById('rateGoogle');
+    var waBtn = document.getElementById('rateWa');
+
+    var paint = function (n) {
+      stars.forEach(function (s, i) { s.classList.toggle('is-on', i < n); });
+    };
+
+    stars.forEach(function (star, i) {
+      var n = i + 1;
+      star.addEventListener('mouseenter', function () { paint(n); });
+      star.addEventListener('focus', function () { paint(n); });
+      star.addEventListener('click', function () {
+        paint(n);
+        if (!hint || !out) return;
+        if (n >= 4) {
+          hint.textContent = isAr ? 'شكرًا! تقييمك على جوجل بيساعد ناس تانية تلاقينا ✦' : 'Thank you! A Google review helps others find us ✦';
+          if (gBtn) gBtn.hidden = false;
+          if (waBtn) waBtn.hidden = true;
+        } else {
+          hint.textContent = isAr ? 'آسفين إن التجربة مكانتش أحسن — قولنا إيه اللي حصل ونصلحه.' : "Sorry the visit fell short — tell us what happened and we'll fix it.";
+          if (gBtn) gBtn.hidden = true;
+          if (waBtn) waBtn.hidden = false;
+        }
+        out.hidden = false;
+      });
+    });
+
+    rate.addEventListener('mouseleave', function () {
+      var on = stars.filter(function (s) { return s.classList.contains('is-on'); }).length;
+      if (!on) paint(0);
+    });
+  }
+
   /* smooth anchors with header offset */
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a[href^="#"]');

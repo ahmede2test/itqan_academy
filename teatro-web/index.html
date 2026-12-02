@@ -169,6 +169,70 @@
     </div>
   </section>
 
+  <!-- ── occasions / what we host ──────────────────────────── -->
+  <section class="sec" id="occasions" style="border-top:1px solid rgba(255,255,255,.06)">
+    <div class="shell">
+      <div class="center" data-reveal style="max-width:640px">
+        <p class="kicker">Occasions · المناسبات</p>
+        <h2 class="h2">المناسبة بتاعة تياترو مش لازم تكون عيد ميلاد بس</h2>
+        <p class="sub" style="margin-top:12px">عندنا أربع مساحات وأربع طرق تجمع بيها الناس — وتقدر تحجزها بضغطة على واتساب.</p>
+      </div>
+
+      <div class="grid-3" style="margin-top:clamp(26px,3.4vw,42px)">
+        <article class="card" data-reveal>
+          <div class="card__ico"><svg viewBox="0 0 24 24"><path d="M12 2a5 5 0 0 0-5 5c0 2 1 3 1 5H6v2h12v-2h-2c0-2 1-3 1-5a5 5 0 0 0-5-5zM8 17h8v2H8v-2zm2 3h4v2h-4v-2z"/></svg></div>
+          <h3>أعياد ميلاد</h3>
+          <p>طاولة مخصّصة، كيكة من برّه، وتنسيق مع فريق الخدمة — اكتب التفاصيل في ملاحظات الحجز.</p>
+        </article>
+        <article class="card" data-reveal>
+          <div class="card__ico"><svg viewBox="0 0 24 24"><path d="M16 11a4 4 0 1 0-4-4 4 4 0 0 0 4 4zM8 13a3 3 0 1 0-3-3 3 3 0 0 0 3 3zm8 0c-2.7 0-8 1.3-8 4v3h16v-3c0-2.7-5.3-4-8-4zM8 15c-.4 0-.9 0-1.4.1C4.4 15.6 2 16.7 2 18.5V21h4v-3c0-1.1.6-2.1 1.6-2.9L8 15z"/></svg></div>
+          <h3>عزومات ولمّات</h3>
+          <p>حجوزات كبيرة على طاولة واحدة أو أكتر — نبعت تأكيد سريع ومكان جاهز قبل وصولكم.</p>
+        </article>
+        <article class="card" data-reveal>
+          <div class="card__ico"><svg viewBox="0 0 24 24"><path d="M4 4h7l9 9-7 7-9-9V4zm3 3a1.5 1.5 0 1 0 1.5 1.5A1.5 1.5 0 0 0 7 7z"/></svg></div>
+          <h3>جلسات وسهرات</h3>
+          <p>ركن الشيشة في الهوا الطلق وسهرة لحد ٢ ص — مناسب للشلة والذكريات اللي مش بتتكرر.</p>
+        </article>
+        <article class="card" data-reveal>
+          <div class="card__ico"><svg viewBox="0 0 24 24"><path d="M3 5h18v2H3V5zm0 6h18v2H3v-2zm0 6h12v2H3v-2z"/></svg></div>
+          <h3>شغل ودراسة</h3>
+          <p>قهوة مضبوطة، إنترنت، وطاولات هادية قبل الظهر — اسأل عن الأوقات الهادية في الويك إند.</p>
+        </article>
+      </div>
+
+      <div class="center" data-reveal style="margin-top:clamp(24px,3vw,36px)">
+        <a class="btn btn--light" href="reserve.html">احجز مناسبتك</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── rate your visit ───────────────────────────────────── -->
+  <section class="sec" id="rate" style="border-top:1px solid rgba(255,255,255,.06);background:radial-gradient(70% 100% at 0% 0%,rgba(187,147,106,.08),transparent 60%)">
+    <div class="shell" style="max-width:820px">
+      <div class="center" data-reveal>
+        <p class="kicker">Your visit · زيارتك</p>
+        <h2 class="h2">عجبتك الزيارة؟ قولنا — وساعدنا نكبر</h2>
+        <p class="sub" style="margin-top:12px">تقييمك بيفرق معانا بجد. اختار تقييمك من خمس نجوم، وإحنا نوجهك على المكان الصح في ثانية:</p>
+      </div>
+
+      <div class="rate" data-reveal>
+        <div class="rate__stars" role="group" aria-label="اختار تقييمك">
+          <button type="button" class="rate__s" data-star="1" aria-label="نجمة واحدة">★</button>
+          <button type="button" class="rate__s" data-star="2" aria-label="نجمتين">★</button>
+          <button type="button" class="rate__s" data-star="3" aria-label="٣ نجوم">★</button>
+          <button type="button" class="rate__s" data-star="4" aria-label="٤ نجوم">★</button>
+          <button type="button" class="rate__s" data-star="5" aria-label="٥ نجوم">★</button>
+        </div>
+        <p class="rate__hint" id="rateHint">اضغط على النجوم فوق…</p>
+        <div class="rate__out" id="rateOut" hidden>
+          <a class="btn btn--light" id="rateGoogle" href="https://www.google.com/maps/place/TEATRO/@30.5654345,31.0096911,17z/data=!4m16!1m9!3m8!1s0x14f7d7fcb7c136c7:0xa553975b78763838!2sTEATRO!8m2!3d30.5654345!4d31.012266!9m1!1b1!16s%2Fg%2F11w80sdkyz" target="_blank" rel="noopener">قيّمنا على جوجل</a>
+          <a class="btn btn--outline" id="rateWa" href="https://wa.me/201070555706?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D9%82%D9%88%D9%84%D9%83%D9%85%20%D8%AD%D8%A7%D8%AC%D8%A9%20%D8%B9%D9%86%20%D8%B2%D9%8A%D8%A7%D8%B1%D8%AA%D9%8A" target="_blank" rel="noopener">كلّمنا على واتساب</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ── visit teaser ──────────────────────────────────────── -->
   <section class="sec" id="visit">
     <div class="shell grid-2">
@@ -300,7 +364,7 @@
 </main>
 
 <!-- site footer -->
-<footer class="foot"><div class="shell"><div class="foot__grid"><div class="foot__brand"><picture><source srcset="assets/img/brand/logo-full.webp" type="image/webp"><img src="assets/img/brand/logo-full.png" alt="TEATRO" width="120" height="156"></picture><p>تياترو — شارع جمال عبد الناصر، أمام مبنى إدارة الجامعة، شبين الكوم، المنوفية.</p></div><div class="foot__col"><h4>الموقع</h4><a href="menu.html">المنيو</a><a href="about.html">الحكاية</a><a href="visit.html">زيارتنا</a><a href="reserve.html">الحجز</a></div><div class="foot__col"><h4>تواصل</h4><a href="tel:+201070555706">010 7055 5706</a><a href="tel:+201070555708">010 7055 5708</a><a href="mailto:info@teatroegy.com">info@teatroegy.com</a></div><div class="foot__col"><h4>السوشيال</h4><a href="https://www.facebook.com/TeatroEgyCom/" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/teatroegy/" target="_blank" rel="noopener">Instagram</a><a href="https://m.me/108740528481074" target="_blank" rel="noopener">Messenger</a></div></div><div class="foot__end"><p>© <span data-year>2026</span> TEATRO — جميع الحقوق محفوظة.</p><p class="tag">Enjoy the golden vibes ✦</p></div></div></footer><div class="float"><a class="wa" href="https://wa.me/201070555706?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%B7%D8%A7%D9%88%D9%84%D8%A9%20%D9%81%D9%8A%20TEATRO" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2a10 10 0 0 0-8.6 15.1L2 22l5.05-1.32A10 10 0 1 0 12.04 2zm5.7 14.1c-.24.68-1.4 1.3-1.93 1.35-.5.05-1.1.1-1.78-.11a13 13 0 0 1-1.62-.6c-2.85-1.23-4.7-4.1-4.85-4.3-.14-.2-1.15-1.53-1.15-2.92 0-1.4.73-2.08 1-2.37.26-.3.57-.37.76-.37h.55c.18 0 .42-.06.65.5.24.58.8 2 .87 2.14.07.15.12.32.02.51-.1.2-.35.5-.53.7-.18.2-.3.3-.15.55.15.24.66 1.1 1.42 1.78.97.87 1.8 1.14 2.05 1.27.24.12.39.1.53-.06.15-.16.62-.72.78-.97.16-.24.32-.2.54-.12.22.08 1.4.66 1.64.78.24.12.4.18.46.28.05.1.05.6-.19 1.28z"/></svg></a><a class="book" href="reserve.html">احجز</a></div><div class="lightbox" id="lightbox" role="dialog" aria-modal="true" hidden><button type="button" class="lightbox__x" aria-label="إغلاق">✕</button><figure><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt=""><figcaption></figcaption></figure></div>
+<footer class="foot"><div class="shell"><div class="foot__grid"><div class="foot__brand"><picture><source srcset="assets/img/brand/logo-full.webp" type="image/webp"><img src="assets/img/brand/logo-full.png" alt="TEATRO" width="120" height="156"></picture><p>تياترو — شارع جمال عبد الناصر، أمام مبنى إدارة الجامعة، شبين الكوم، المنوفية.</p></div><div class="foot__col"><h4>الموقع</h4><a href="menu.html">المنيو</a><a href="about.html">الحكاية</a><a href="visit.html">زيارتنا</a><a href="reserve.html">الحجز</a></div><div class="foot__col"><h4>تواصل</h4><a href="tel:+201070555706">010 7055 5706</a><a href="tel:+201070555708">010 7055 5708</a><a href="mailto:info@teatroegy.com">info@teatroegy.com</a></div><div class="foot__col"><h4>السوشيال</h4><a href="https://www.facebook.com/TeatroEgyCom/" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/teatroegy/" target="_blank" rel="noopener">Instagram</a><a href="https://m.me/108740528481074" target="_blank" rel="noopener">Messenger</a></div></div><div class="foot__end"><p>© <span data-year>2026</span> TEATRO — جميع الحقوق محفوظة.</p><p class="tag"><a href="kit.html" style="color:var(--muted)">للمالك · Owner</a> &nbsp;✦&nbsp; Enjoy the golden vibes</p></div></div></footer><div class="float"><a class="wa" href="https://wa.me/201070555706?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%B7%D8%A7%D9%88%D9%84%D8%A9%20%D9%81%D9%8A%20TEATRO" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2a10 10 0 0 0-8.6 15.1L2 22l5.05-1.32A10 10 0 1 0 12.04 2zm5.7 14.1c-.24.68-1.4 1.3-1.93 1.35-.5.05-1.1.1-1.78-.11a13 13 0 0 1-1.62-.6c-2.85-1.23-4.7-4.1-4.85-4.3-.14-.2-1.15-1.53-1.15-2.92 0-1.4.73-2.08 1-2.37.26-.3.57-.37.76-.37h.55c.18 0 .42-.06.65.5.24.58.8 2 .87 2.14.07.15.12.32.02.51-.1.2-.35.5-.53.7-.18.2-.3.3-.15.55.15.24.66 1.1 1.42 1.78.97.87 1.8 1.14 2.05 1.27.24.12.39.1.53-.06.15-.16.62-.72.78-.97.16-.24.32-.2.54-.12.22.08 1.4.66 1.64.78.24.12.4.18.46.28.05.1.05.6-.19 1.28z"/></svg></a><a class="book" href="reserve.html">احجز</a></div><div class="lightbox" id="lightbox" role="dialog" aria-modal="true" hidden><button type="button" class="lightbox__x" aria-label="إغلاق">✕</button><figure><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt=""><figcaption></figcaption></figure></div>
 <script src="assets/js/app.js" defer></script>
 </body>
 </html>
