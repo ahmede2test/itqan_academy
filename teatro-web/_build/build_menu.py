@@ -42,6 +42,7 @@ MENU = [
                 intro="Coffee is the heart of TEATRO — dialled-in espresso, steamed milk, and ice that locks the flavour in. Everything we pour sits under this section.",
                 hint="Full menu"),
         cover="bev",
+        open_btn=dict(ar="شوف غلاف المشروبات", en="Open the drinks cover"),
         groups=[
             dict(icon=CUP, ar="قهوة ساخنة", en="Hot coffee", items=[
                 ("إسبريسو ودوبيو", "Espresso · Doppio", ["قوي"], "Espresso · Doppio", ["Strong"]),
@@ -66,7 +67,7 @@ MENU = [
                 ("عصير برتقال", "Orange", ["طازج"], "Orange", ["Fresh"]),
                 ("ليمون بالنعناع", "Lemon & Mint", ["منعش"], "Lemon & Mint", ["Refreshing"]),
                 ("مانجو", "Mango", ["موسمي"], "Mango", ["Seasonal"]),
-                ("ميكس فواكه", "Fruit Mix", ["أكثر طلبًا"], "Fruit Mix", ["Most ordered"]),
+                ("عصير فواكه مشكّل", "Mixed Fruit Juice", ["أكثر طلبًا"], "Mixed Juice", ["Most ordered"]),
             ]),
         ],
         notes_ar=["أصناف الموسم بتتغيّر — اسأل عن الجديد", "سكر وثلج Light / Regular / Extra", "تيك أواي وتوصيل"],
@@ -83,6 +84,7 @@ MENU = [
                 intro="We open at 9 AM with a real breakfast, not a rushed sandwich: eggs your way, pancakes, and a full table spread worth sitting down for.",
                 hint="Full menu"),
         cover="breakfast",
+        open_btn=dict(ar="شوف غلاف الفطار", en="Open the breakfast cover"),
         groups=[
             dict(icon=EGG, ar="بيض", en="Eggs", items=[
                 ("بيض مقلي", "Fried Eggs", ["على مزاجك"], "Fried Eggs", ["Your way"]),
@@ -118,6 +120,7 @@ MENU = [
                 intro="The kitchen cooks to order — nothing sits under a lamp. From a hot bowl of soup through the grills and onto dessert.",
                 hint="Full menu"),
         cover="food",
+        open_btn=dict(ar="شوف غلاف الطعام", en="Open the food cover"),
         groups=[
             dict(icon=STARTER, ar="مقبلات", en="Starters", items=[
                 ("سمبوسة جبنة", "Cheese Sambousek", ["نباتي"], "Cheese Sambousek", ["Vegetarian"]),
@@ -159,6 +162,7 @@ MENU = [
                 intro="The hookah corner is built for a calm late evening — well-managed charcoal, a fresh bowl every time, and flavours mixed to your taste. Outdoor area only.",
                 hint="Full menu"),
         cover="hookah",
+        open_btn=dict(ar="شوف غلاف الشيشة", en="Open the hookah cover"),
         groups=[
             dict(icon=HOOKAH, ar="كلاسيك", en="Classic", items=[
                 ("تفاحتين", "Double Apple", ["الأشهر"], "Double Apple", ["Most popular"]),
@@ -313,7 +317,7 @@ def header(m):
 <a class="skip" href="#main">{m['skip']}</a>
 
 <div class="topline"><div class="shell"><p class="topline__note"><span class="dot"></span>{m['open']}</p><div class="topline__right"><a class="topline__tel" href="tel:+201070555706" dir="ltr">{PHONE}</a><a href="{WA}" target="_blank" rel="noopener">WhatsApp</a></div></div></div>
-<header class="hdr"><div class="shell"><a class="logo" href="index.html" aria-label="TEATRO"><picture><source srcset="{p}assets/img/brand/monogram.webp" type="image/webp"><img src="{p}assets/img/brand/monogram.png" alt="" width="60" height="80"></picture><span class="logo-txt"><b>TEATRO</b><span>Enjoy the golden vibes</span></span></a><nav class="nav" id="nav" aria-label="{m['nav_label']}">{nav}</nav><div class="hdr__end"><a class="lang" href="{m['lang_switch_href']}" hreflang="{m['lang_switch_code']}">{flag}{m['lang_switch_label']}</a><a class="btn btn--light btn--sm" href="reserve.html">{m['book']}</a><button type="button" class="burger" aria-expanded="false" aria-controls="nav" aria-label="{m['burger']}"><i></i><i></i></button></div></div></header>'''
+<header class="hdr"><div class="shell"><a class="logo" href="index.html" aria-label="TEATRO"><picture><source srcset="{p}assets/img/brand/monogram.webp" type="image/webp"><img src="{p}assets/img/brand/monogram.png" alt="" width="60" height="80"></picture><span class="logo-txt"><b>TEATRO</b></span></a><nav class="nav" id="nav" aria-label="{m['nav_label']}">{nav}</nav><div class="hdr__end"><a class="lang" href="{m['lang_switch_href']}" hreflang="{m['lang_switch_code']}">{flag}{m['lang_switch_label']}</a><a class="btn btn--light btn--sm" href="reserve.html">{m['book']}</a><button type="button" class="burger" aria-expanded="false" aria-controls="nav" aria-label="{m['burger']}"><i></i><i></i></button></div></div></header>'''
 
 
 def tabs(m):
@@ -365,8 +369,7 @@ def panel(m, sec, index):
           <h2 class="mp-panel__h">{html.escape(t['name'])}</h2>
           <p class="mp-panel__intro">{html.escape(t['intro'])}</p>
           <div class="mp-panel__cta">
-            <button type="button" class="btn btn--light btn--sm" data-lightbox="{p}assets/img/menu/{sec['cover']}.jpg" data-caption="{t['cover_cap']}" data-alt="{t['cover_alt']}">{html.escape(t['hint'])}</button>
-            <a class="btn btn--outline btn--sm" href="{WA}?text={WA_ASK[m['lang']].replace(' ', '%20')}" target="_blank" rel="noopener">{m['cta_wa']}</a>
+            <button type="button" class="btn btn--light btn--sm" data-lightbox="{p}assets/img/menu/{sec['cover']}.jpg" data-caption="{t['cover_cap']}" data-alt="{t['cover_alt']}">{html.escape(sec['open_btn'][m['lang']])}</button>
           </div>
         </div>
         <button type="button" class="mp-panel__cover" data-lightbox="{p}assets/img/menu/{sec['cover']}.jpg" data-caption="{t['cover_cap']}" data-alt="{t['cover_alt']}" aria-label="{html.escape(t['cover_alt'])}">
@@ -393,6 +396,7 @@ def footer(m):
 
 def build(m):
     panels = "\n\n    ".join(panel(m, s, i) for i, s in enumerate(MENU))
+    first_id = MENU[0]["id"]
     return f'''{head(m)}
 {header(m)}
 
@@ -405,7 +409,7 @@ def build(m):
       <p class="lead">{m['lead']}</p>
       <div class="mp-hero__cta">
         <a class="btn btn--light" href="reserve.html">{m['cta_book']}</a>
-        <a class="btn btn--outline" href="{WA}?text={WA_ASK[m['lang']].replace(' ', '%20')}" target="_blank" rel="noopener">{m['cta_wa']}</a>
+        <a class="btn btn--outline" href="#panel-{first_id}" data-jump>{m['jump']}</a>
       </div>
     </div>
   </section>

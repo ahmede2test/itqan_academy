@@ -166,6 +166,19 @@
     if (idx >= 0 && idx !== current) select(idx, { updateUrl: false });
   });
 
+  /* ── "jump to the items" button in the hero ─────────────── */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-jump]'), function (btn) {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+      var body = document.querySelector('.mp-body');
+      if (!body) return;
+      var y = body.getBoundingClientRect().top + window.pageYOffset - 78;
+      window.scrollTo({ top: y, behavior: 'smooth' });
+      var p = panels[current];
+      if (p) p.focus({ preventScroll: true });
+    });
+  });
+
   /* ── nav links that point at a category (menu.html#food) ── */
   window.addEventListener('load', function () {
     var idx = fromHash();
