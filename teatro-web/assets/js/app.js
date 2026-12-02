@@ -88,7 +88,7 @@
     var shutBox = function () {
       box.classList.remove('open');
       document.body.style.overflow = '';
-      window.setTimeout(function () { box.hidden = true; lbImg.src = ''; }, 300);
+      window.setTimeout(function () { box.hidden = true; lbImg.removeAttribute('src'); }, 300);
       if (lastFocus && lastFocus.focus) lastFocus.focus();
     };
 
@@ -101,8 +101,35 @@
     });
     if (lbX) lbX.addEventListener('click', shutBox);
     box.addEventListener('click', function (e) { if (e.target === box) shutBox(); });
+
+    /* keep keyboard focus inside the dialog while it is open */
+    var focusables = function () {
+      return Array.prototype.filter.call(
+        box.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])'),
+        function (el) { return el.offsetParent !== null; });
+    };
+    box.addEventListener('keydown', function (e) {
+      if (e.key !== 'Tab') return;
+      var f = focusables();
+      if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    });
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && !box.hidden) shutBox();
+    });
+    /* clicking a menu cover should also be keyboard-operable */
+    document.querySelectorAll('[data-lightbox]').forEach(function (el) {
+      if (el.tagName === 'BUTTON') return;
+      el.setAttribute('tabindex', '0');
+      el.setAttribute('role', 'button');
+      el.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openBox(el.getAttribute('data-lightbox'), el.getAttribute('data-caption'), el.getAttribute('data-alt'));
+        }
+      });
     });
   }
 
@@ -119,6 +146,9 @@
       dateEl.min = iso;
       dateEl.value = iso;
     }
+    /* the kitchen closes at 2 AM, so the time picker starts at 09:00 */
+    var timeEl = form.querySelector('#fTime');
+    if (timeEl) timeEl.min = '09:00';
     var say = function (msg, kind) {
       if (!hint) return;
       hint.textContent = msg;
@@ -142,6 +172,23 @@
       if (name.length < 2) { say(isAr ? 'اكتب اسمك الأول على الأقل 🙏' : 'Please enter your name.', 'bad'); form.querySelector('#fName').focus(); return; }
       if (phone.replace(/\D/g, '').length < 10) { say(isAr ? 'رقم الموبايل مش مظبوط.' : 'Please check the phone number.', 'bad'); form.querySelector('#fPhone').focus(); return; }
       if (!date || !time) { say(isAr ? 'اختار التاريخ والوقت.' : 'Pick a date and time.', 'bad'); return; }
+
+      /* the venue is open 9:00 → 02:00, so validate against real opening hours */
+      var when = new Date(date + 'T' + time);
+      if (isNaN(when.getTime())) { say(isAr ? 'التاريخ أو الوقت مش مظبوط.' : 'Please check the date and time.', 'bad'); return; }
+      if (when.getTime() < Date.now() - 60000) {
+        say(isAr ? 'الوقت ده فات — اختار وقت جاي.' : 'That time has passed — pick an upcoming slot.', 'bad'); return;
+      }
+      var hh = when.getHours(), mm = when.getMinutes();
+      var openNow = (hh > 9 || (hh === 9 && mm >= 0)) || hh < 2 || (hh === 2 && mm === 0);
+      if (!openNow) {
+        say(isAr ? 'إحنا بنفتح من ٩ ص لحد ٢ ص — اختار وقت في المواعيد دي.' : 'We are open 9 AM – 2 AM — please pick a time within opening hours.', 'bad'); return;
+      }
+      var phoneDigits = phone.replace(/\D/g, '');
+      if (!/^(01[0125]\d{8}|2010[125]\d{8})$/.test(phoneDigits)) {
+        say(isAr ? 'اكتب رقم موبايل مصري صحيح (01xxxxxxxxx).' : 'Enter a valid Egyptian mobile number (01xxxxxxxxx).', 'bad');
+        form.querySelector('#fPhone').focus(); return;
+      }
 
       var lines = isAr
         ? ['مرحبًا TEATRO 👋', 'عايز أحجز طاولة:', '• الاسم: ' + name, '• الموبايل: ' + phone,
