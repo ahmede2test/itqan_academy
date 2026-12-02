@@ -457,3 +457,26 @@ picture{display:contents}
 @media (max-width:620px){
   .rate__s{width:46px;height:46px;font-size:22px}
 }
+
+/* ── booking band (home) ────────────────────────────────── */
+.bookband{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(24px,4vw,54px);align-items:center}
+.bookband__tx{max-width:56ch}
+.bookband__meta{display:flex;flex-wrap:wrap;gap:clamp(16px,3vw,38px);margin-top:clamp(20px,2.6vw,28px);padding-top:clamp(16px,2vw,22px);border-top:1px solid rgba(255,255,255,.08)}
+.bookband__meta span{display:flex;flex-direction:column;gap:3px;font-size:11px;color:var(--muted);letter-spacing:.06em}
+.bookband__meta b{font-size:15px;font-weight:600;color:#fff;letter-spacing:0}
+.bookband__cta{display:flex;flex-direction:column;align-items:stretch;gap:10px;min-width:220px}
+.bookband__cta .link-gold{text-align:center;font-size:12px;margin-top:2px}
+@media (max-width:860px){
+  .bookband{grid-template-columns:1fr}
+  .bookband__cta{min-width:0}
+}
+
+/* ── directions note (visit) ────────────────────────────── */
+.map-note{
+  display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;
+  margin-top:clamp(24px,3vw,36px);padding:18px 22px;
+  border:1px solid var(--line-gold);border-radius:var(--r);
+  background:linear-gradient(100deg,rgba(187,147,106,.09),rgba(255,255,255,.02));
+}
+.map-note b{display:block;font-size:13px;color:#fff;letter-spacing:.06em;margin-bottom:3px}
+.map-note span{font-size:11.5px;color:var(--muted)}

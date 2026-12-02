@@ -241,6 +241,10 @@
     });
   }
 
+  /* print button (QR kit) */
+  var printBtn = document.getElementById('printBtn');
+  if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
+
   /* smooth anchors with header offset */
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a[href^="#"]');
