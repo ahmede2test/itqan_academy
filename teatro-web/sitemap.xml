@@ -13,19 +13,19 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://ahmede2test.github.io/itqan_academy/teatro-web/about.html</loc>
+    <loc>https://ahmede2test.github.io/itqan_academy/teatro-web/reserve.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://ahmede2test.github.io/itqan_academy/teatro-web/visit.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ahmede2test.github.io/itqan_academy/teatro-web/reserve.html</loc>
+    <loc>https://ahmede2test.github.io/itqan_academy/teatro-web/about.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -34,22 +34,10 @@
     <loc>https://ahmede2test.github.io/itqan_academy/teatro-web/en/index.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ahmede2test.github.io/itqan_academy/teatro-web/en/menu.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://ahmede2test.github.io/itqan_academy/teatro-web/en/about.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ahmede2test.github.io/itqan_academy/teatro-web/en/visit.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -59,5 +47,17 @@
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ahmede2test.github.io/itqan_academy/teatro-web/en/visit.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ahmede2test.github.io/itqan_academy/teatro-web/en/about.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>
