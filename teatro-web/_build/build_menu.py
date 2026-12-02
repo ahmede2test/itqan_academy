@@ -42,11 +42,12 @@ MENU = [
                 intro="Coffee is the heart of TEATRO — dialled-in espresso, steamed milk, and ice that locks the flavour in. Everything we pour sits under this section.",
                 hint="Full menu"),
         cover="bev",
-        open_btn=dict(ar="شوف غلاف المشروبات", en="Open the drinks cover"),
+        hint=dict(ar="مشروبات", en="Beverages"),
+        open_btn=dict(ar="اتفضل القايمة", en="See the list"),
         groups=[
             dict(icon=CUP, ar="قهوة ساخنة", en="Hot coffee", items=[
                 ("إسبريسو ودوبيو", "Espresso · Doppio", ["قوي"], "Espresso · Doppio", ["Strong"]),
-                ("أمريكانو", "Americano", ["خفيف"], "Americano", ["Light"]),
+                ("أمريكانو", "Americano", ["خفيف"], "Americano", ["Smooth"]),
                 ("كابتشينو", "Cappuccino", ["حليب مبخّر"], "Cappuccino", ["Steamed milk"]),
                 ("لاتيه", "Latte", ["ناعم"], "Latte", ["Smooth"]),
                 ("قهوة تركي", "Turkish", ["كلاسيك"], "Turkish coffee", ["Classic"]),
@@ -58,7 +59,7 @@ MENU = [
                 ("سبيشال البيت", "House Special", ["توقيعنا"], "House Special", ["Signature"]),
             ]),
             dict(icon=TEA, ar="شاي وأعشاب", en="Tea & herbs", items=[
-                ("شاي أخضر", "Green Tea", ["خفيف"], "Green Tea", ["Light"]),
+                ("شاي أخضر", "Green Tea", ["خفيف"], "Green Tea", ["Delicate"]),
                 ("شاي بالنعناع", "Mint Tea", ["منعش"], "Mint Tea", ["Refreshing"]),
                 ("كركديه", "Hibiscus", ["بارد أو ساخن"], "Hibiscus", ["Hot or iced"]),
                 ("ينسون وحلبة", "Anise · Fenugreek", ["بعد الأكل"], "Anise · Fenugreek", ["After meal"]),
@@ -84,7 +85,8 @@ MENU = [
                 intro="We open at 9 AM with a real breakfast, not a rushed sandwich: eggs your way, pancakes, and a full table spread worth sitting down for.",
                 hint="Full menu"),
         cover="breakfast",
-        open_btn=dict(ar="شوف غلاف الفطار", en="Open the breakfast cover"),
+        hint=dict(ar="فطار", en="Breakfast"),
+        open_btn=dict(ar="افتح الفطار", en="Open breakfast"),
         groups=[
             dict(icon=EGG, ar="بيض", en="Eggs", items=[
                 ("بيض مقلي", "Fried Eggs", ["على مزاجك"], "Fried Eggs", ["Your way"]),
@@ -93,17 +95,17 @@ MENU = [
                 ("بيض بالبسطرمة", "Pastrami Eggs", ["مميّز"], "Pastrami Eggs", ["Signature"]),
             ]),
             dict(icon=PANCAKE, ar="حلو", en="Sweet", items=[
-                ("بان كيك بالعسل", "Honey Pancakes", ["للمشاركة"], "Honey Pancakes", ["To share"]),
+                ("بان كيك بالعسل", "Honey Pancakes", ["طبق كبير"], "Honey Pancakes", ["To share"]),
                 ("وافل", "Waffle", ["مع الشوكولاتة"], "Waffle", ["With chocolate"]),
-                ("كريب", "Crepe", ["حشو حسب الطلب"], "Crepe", ["Filling on request"]),
+                ("كريب", "Crepe", ["حشو على مزاجك"], "Crepe", ["Filling of choice"]),
             ]),
             dict(icon=SPREAD, ar="سفرة", en="The spread", items=[
                 ("طبق السفرة الكامل", "Full Breakfast Spread", ["مخبوزات · جبن · مربى"], "Full Breakfast Spread", ["Breads · cheese · jam"]),
                 ("فول وطعمية", "Foul & Falafel", ["مصري"], "Foul & Falafel", ["Egyptian"]),
-                ("جبن مشكّل", "Cheese Platter", ["للمشاركة"], "Cheese Platter", ["To share"]),
+                ("جبن مشكّل", "Cheese Platter", ["بارد"], "Cheese Platter", ["Chilled plate"]),
             ]),
             dict(icon=LEAF, ar="نباتي", en="Vegetarian", items=[
-                ("بدائل نباتية", "Vegetarian Options", ["عند الطلب"], "Vegetarian Options", ["On request"]),
+                ("بدائل نباتية", "Vegetarian Options", ["عند الطلب"], "Vegetarian Options", ["Ask the team"]),
             ]),
         ],
         notes_ar=["بيتقدّم لحد قبل الظهر", "أطباق مشاركة للسفرة", "بدائل نباتية عند الطلب"],
@@ -120,20 +122,21 @@ MENU = [
                 intro="The kitchen cooks to order — nothing sits under a lamp. From a hot bowl of soup through the grills and onto dessert.",
                 hint="Full menu"),
         cover="food",
-        open_btn=dict(ar="شوف غلاف الطعام", en="Open the food cover"),
+        hint=dict(ar="طعام", en="Food"),
+        open_btn=dict(ar="اختار طبقتك", en="Pick your dish"),
         groups=[
             dict(icon=STARTER, ar="مقبلات", en="Starters", items=[
-                ("سمبوسة جبنة", "Cheese Sambousek", ["نباتي"], "Cheese Sambousek", ["Vegetarian"]),
+                ("سمبوسة جبنة", "Cheese Sambousek", ["نباتي"], "Cheese Sambousek", ["Meat-free"]),
                 ("سمبوسة لحمة", "Meat Sambousek", ["كلاسيك"], "Meat Sambousek", ["Classic"]),
                 ("بطاطس بالجبن", "Cheesy Fries", ["للمشاركة"], "Cheesy Fries", ["To share"]),
             ]),
             dict(icon=SOUP, ar="شوربات", en="Soups", items=[
                 ("شوربة فراخ بالكريمة", "Creamy Chicken Soup", ["الأكثر طلبًا"], "Creamy Chicken Soup", ["Most ordered"]),
                 ("شوربة سي فود", "Seafood Soup", ["بحري"], "Seafood Soup", ["Seafood"]),
-                ("شوربة لسان عصفور", "Orzo Soup", ["خفيفة"], "Orzo Soup", ["Light"]),
+                ("شوربة لسان عصفور", "Orzo Soup", ["خفيفة"], "Orzo Soup", ["Comforting"]),
             ]),
             dict(icon=SANDWICH, ar="ساندويتشات وبرجر", en="Sandwiches & burgers", items=[
-                ("برجر لحمة", "Beef Burger", ["الأنسب"], "Beef Burger", ["House pick"]),
+                ("برجر لحمة", "Beef Burger", ["الأنسب"], "Beef Burger", ["Best seller"]),
                 ("برجر فراخ", "Chicken Burger", ["مقرمش"], "Chicken Burger", ["Crispy"]),
                 ("كلوب ساندويتش", "Club Sandwich", ["كبير"], "Club Sandwich", ["Generous"]),
                 ("شاورما", "Shawarma", ["مصري"], "Shawarma", ["Egyptian"]),
@@ -162,7 +165,8 @@ MENU = [
                 intro="The hookah corner is built for a calm late evening — well-managed charcoal, a fresh bowl every time, and flavours mixed to your taste. Outdoor area only.",
                 hint="Full menu"),
         cover="hookah",
-        open_btn=dict(ar="شوف غلاف الشيشة", en="Open the hookah cover"),
+        hint=dict(ar="شيشة", en="Hookah"),
+        open_btn=dict(ar="شوف النكهات", en="See the flavours"),
         groups=[
             dict(icon=HOOKAH, ar="كلاسيك", en="Classic", items=[
                 ("تفاحتين", "Double Apple", ["الأشهر"], "Double Apple", ["Most popular"]),
@@ -171,21 +175,21 @@ MENU = [
             ]),
             dict(icon=FRUIT, ar="فواكه", en="Fruit", items=[
                 ("مانجا", "Mango", ["حلو"], "Mango", ["Sweet"]),
-                ("عنب", "Grape", ["خفيف"], "Grape", ["Light"]),
+                ("عنب", "Grape", ["خفيف"], "Grape", ["Mellow"]),
                 ("ليمون", "Lemon", ["حامض"], "Lemon", ["Citrus"]),
             ]),
             dict(icon=MIX, ar="ميكس", en="Mixes", items=[
-                ("ميكس البيت", "House Mix", ["توصية الشيف"], "House Mix", ["House pick"]),
+                ("ميكس البيت", "House Mix", ["توصية الشيف"], "House Mix", ["Chef's pick"]),
                 ("ميكس فواكه", "Fruit Mix", ["عدة نكهات"], "Fruit Mix", ["Multi-flavour"]),
             ]),
             dict(icon=COAL, ar="الخدمة", en="Service", items=[
-                ("تغيير فحم", "Coal Refresh", ["على الطلب"], "Coal Refresh", ["On request"]),
+                ("تغيير فحم", "Coal Refresh", ["وقت ما تحب"], "Coal Refresh", ["On request"]),
                 ("رأس جديد", "Fresh Bowl", ["كل مرة"], "Fresh Bowl", ["Every time"]),
                 ("منطقة الهوا الطلق", "Outdoor Area", ["جلسة مخصصة"], "Outdoor Area", ["Dedicated seating"]),
             ]),
         ],
-        notes_ar=["تغيير فحم على الطلب", "نكهات فواكه، نعناع، وميكس البيت", "مخصص للمنطقة الخارجية"],
-        notes_en=["Coal refresh on request", "Fruit, mint and house mix flavours", "Outdoor area only"],
+        notes_ar=["تغيير فحم في أي وقت", "نكهات فواكه، نعناع، وميكس البيت", "مخصص للمنطقة الخارجية"],
+        notes_en=["Coal refreshed any time", "Fruit, mint and house mix flavours", "Outdoor area only"],
     ),
 ]
 
@@ -208,7 +212,7 @@ META = {
         lang_switch_code="ar", flag=True,
         skip="تخطَّ إلى المحتوى", open="مفتوح يوميًا حتى ٢:٠٠ ص",
         nav_label="التنقل", book="احجز طاولة", burger="القائمة",
-        kicker="The menus · المنيو", h1="المنيو الرسمي",
+        kicker="أربع منيوهات في مكان واحد", h1="المنيو",
         lead="اختار القسم اللي انت عايزه — كل قسم بيفتح بأصنافه منظّمة قدامك، والغلاف الرسمي بضغطة واحدة. الأسعار الرسمية على الأغلفة لأن المنيو بيتحدّث كل موسم.",
         cta_book="احجز طاولة", cta_wa="اسأل على واتساب",
         tabs_label="أقسام المنيو", search_ph="دوّر على صنف…", search_label="ابحث في المنيو",
@@ -216,7 +220,7 @@ META = {
         order_h="عايز تطلب أو تحجز؟",
         order_p="التوصيل وتيك أواي على نفس أرقام المكان، والحجز بيروح لرقم الحجوزات مباشرة — وأي استفسار عن صنف إحنا موجودين.",
         order_wa="اطلب على واتساب", order_book="احجز طاولة",
-        quote="«المنيو بيتحدّث مع الموسم — والأغلفة الرسمية دايماً هي المرجع.»",
+        quote="«لو دوّرت على صنف وملقيتهوش، اسألنا — بنجدد حسب الموسم.»",
         cite="TEATRO · Menus",
         results_for="نتايج البحث",
         jump="روح للأصناف", cover_hint="المنيو كامل",
@@ -236,7 +240,7 @@ META = {
         lang_switch_code="ar", flag=False,
         skip="Skip to content", open="Open daily until 2:00 AM",
         nav_label="Main", book="Book a table", burger="Menu",
-        kicker="The menus", h1="The official menu",
+        kicker="Four menus, one place", h1="The menu",
         lead="Pick the section you're after — it opens straight onto its organised items, with the official cover one tap away. Official prices live on the covers because the menu is refreshed each season.",
         cta_book="Book a table", cta_wa="Ask on WhatsApp",
         tabs_label="Menu sections", search_ph="Search the menu…", search_label="Search the menu",
@@ -244,7 +248,7 @@ META = {
         order_h="Want to order or book?",
         order_p="Delivery and takeaway run on the same venue numbers, and reservations go straight to the bookings line — we're here for any question about an item.",
         order_wa="Order on WhatsApp", order_book="Book a table",
-        quote="“The menu is refreshed each season — the official covers are always the reference.”",
+        quote="“If you can't find something, ask us — we rotate with the season.”",
         cite="TEATRO · Menus",
         results_for="Search results",
         jump="Jump to items", cover_hint="Full menu",
@@ -374,7 +378,7 @@ def panel(m, sec, index):
         </div>
         <button type="button" class="mp-panel__cover" data-lightbox="{p}assets/img/menu/{sec['cover']}.jpg" data-caption="{t['cover_cap']}" data-alt="{t['cover_alt']}" aria-label="{html.escape(t['cover_alt'])}">
           <picture><source srcset="{p}assets/img/menu/{sec['cover']}.webp" type="image/webp"><img src="{p}assets/img/menu/{sec['cover']}.jpg" alt="{html.escape(t['cover_alt'])}" width="900" height="900" loading="lazy"></picture>
-          <span class="mp-panel__cover-hint">{html.escape(t['hint'])} ↗</span>
+          <span class="mp-panel__cover-hint">{html.escape(sec['hint'][m['lang']])} ↗</span>
         </button>
       </div>
       <div class="mp-grps">
