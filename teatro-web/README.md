@@ -170,3 +170,27 @@ python3 -m http.server 8080
 - **التليفون:** 010 7055 5706 · 010 7055 5708
 - **الإيميل:** info@teatroegy.com
 - **سوشيال:** [Facebook](https://www.facebook.com/TeatroEgyCom/) · [Instagram](https://www.instagram.com/teatroegy/) · [Messenger](https://m.me/108740528481074)
+
+## فحص التكرار (Repeat check)
+
+الموقع بيتبني بفكرة "مفيش جملة متكررة". فيه سكريبت بيفحص كل صفحة وبيطلع أي جملة
+من ٤ كلمات اتكررت، مع تجاهل الهيدر والفوتر والناڤ (لأنهم تنقّل مش محتوى).
+
+```bash
+cd teatro-web
+python3 _build/audit_repeats.py     # exit 0 = نضيف
+```
+
+شغّله قبل أي نشر. لو طلع ١، يبقى فيه تكرار لازم يتشال.
+
+## بناء المنيو (Menu build)
+
+`menu.html` و `en/menu.html` **مش بيتكتبوا بإيد** — بيتولّدوا من ملف واحد:
+
+```bash
+cd teatro-web
+python3 _build/build_menu.py        # لازم تتشغّل من teatro-web/ مش من _build/
+```
+
+عشان كده العربي والإنجليزي مستحيل يختلفوا، وأي تعديل في الأسعار أو الأصناف
+بيتعمل مرة واحدة في `MENU`.
